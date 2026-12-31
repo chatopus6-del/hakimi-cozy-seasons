@@ -51,7 +51,7 @@
     "chat": {
       "src": "assets/nordic-xmas-sleigh.webp",
       "rendering": "auto",
-      "opacity": 0.27
+      "opacity": 0.37
     }
   }
 }

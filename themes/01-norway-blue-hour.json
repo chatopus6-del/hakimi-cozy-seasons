@@ -51,7 +51,7 @@
     "chat": {
       "src": "assets/norway-blue-hour.webp",
       "rendering": "auto",
-      "opacity": 0.28
+      "opacity": 0.38
     }
   }
 }

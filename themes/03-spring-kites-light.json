@@ -51,7 +51,7 @@
     "chat": {
       "src": "assets/spring-kites.webp",
       "rendering": "auto",
-      "opacity": 0.24
+      "opacity": 0.38
     }
   }
 }
