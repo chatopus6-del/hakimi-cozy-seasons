@@ -3,6 +3,10 @@
 > Google Antigravity **官方原生动态壁纸**主题插件 —— 经典反重力猫娘（Gemini 娘）3 合 1 治愈系无缝循环动态主题包。
 > **纯动态无音效 · 零客户端魔改 · 不惧官方更新 · 安装后原生一键切换。**
 
+👉 **[点击前往 Releases 一键下载 v1.0.0 安装包](https://github.com/chatopus6-del/hakimi-cozy-seasons/releases/latest)** ｜ **[去许愿池投票下一弹新主题](https://github.com/chatopus6-del/hakimi-cozy-seasons/issues)**
+
+---
+
 ## ✨ 3 套原生无缝循环动态主题
 
 所有壁纸均为 **1280×720 无缝循环动态 WebP（Animated WebP，静音、每张严格 < 4 MiB）**，专为 Antigravity 布局定制（**右侧人物主体 + 左侧通透留白**），首页全屏呈现动态插画并柔和渐隐，对话页搭配精准透明度与专属 **WCAG AA** 护眼色板，氛围感与代码可读性兼得。
@@ -32,15 +36,17 @@
 
 ### 方法一：一键安装脚本（推荐）
 
-- **Windows**：点击右上角 `Code` → `Download ZIP`，**完整解压后再**双击运行 `install-windows.bat`。
-- **macOS / Linux**：解压后在终端运行：
-  ```bash
-  chmod +x install-macos-linux.sh && ./install-macos-linux.sh
-  ```
+1. 前往右侧 **[Releases](https://github.com/chatopus6-del/hakimi-cozy-seasons/releases/latest)** 下载 `hakimi-cozy-seasons-v1.0.0.zip`（或点击右上角 `Code` → `Download ZIP`），**完整解压文件夹**；
+2. 按系统运行对应脚本：
+   - **Windows**：双击运行 `install-windows.bat`。
+   - **macOS / Linux**：在终端运行：
+     ```bash
+     chmod +x install-macos-linux.sh && ./install-macos-linux.sh
+     ```
 
 ### 方法二：手动复制安装
 
-将本仓库中的 `plugin.json`、`themes/`、`assets/`（以及可选的 `README.md`、`LICENSE`）复制到 Antigravity 全局插件目录即可：
+将解压后的 `plugin.json`、`themes/`、`assets/`（以及可选的 `README.md`、`LICENSE`）复制到 Antigravity 全局插件目录即可：
 
 - **Windows**：`%USERPROFILE%\.gemini\config\plugins\hakimi-cozy-seasons`
 - **macOS / Linux**：`~/.gemini/config/plugins/hakimi-cozy-seasons`
@@ -53,9 +59,18 @@
 
 1. **最直接（一次看全 3 套）**：打开 Antigravity 的 **Plugins（插件）→ 哈基米 · 温馨物语 → Themes**，即可一次性看到全部 3 套主题卡片，点任意卡片上的 **Apply** 立即切换（切到 **New chat / Home** 首页或对话页即可预览动态壁纸）。
 2. **外观预设快速切换**：也可以在 **Settings（设置）→ Appearance（外观）→ Preset（预设）** 中切换——注意 Preset 列表会按当前的深色/浅色模式分组显示：
-   - **深色模式（Dark）**下显示：`哈基米 · 挪威蓝调`、`哈基米 · 圣诞驯鹿夜`
-   - **浅色模式（Light）**下显示：`哈基米 · 春日放风筝`
+   - **深色模式（Dark）** 下显示：`哈基米 · 挪威蓝调`、`哈基米 · 圣诞驯鹿夜`
+   - **浅色模式（Light）** 下显示：`哈基米 · 春日放风筝`
 3. 首页与聊天对话页均会播放无缝循环动态壁纸，侧边栏、设置页、气泡卡片与代码高亮同步切换为配套专属色板；随时可在 Preset 中切回 `Default` 默认主题。
+
+---
+
+## 💌 下一弹主题许愿池
+
+想要什么新季节或新场景（比如 **仲夏萤火夏夜 / 暖秋银杏书屋 / 雨夜暖灯咖啡馆 / 极光温泉**）？
+欢迎直接点进 **[Issues 许愿池](https://github.com/chatopus6-del/hakimi-cozy-seasons/issues)** 留言或点 👍 投票，呼声最高的会直接做成下个版本免费更新！
+
+如果这套温馨主题让你写代码/聊天心情变好了，欢迎右上角点一个免费的 **⭐ Star** 支持一下～
 
 ---
 
