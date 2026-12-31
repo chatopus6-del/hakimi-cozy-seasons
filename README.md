@@ -1,0 +1,86 @@
+# 哈基米 · 温馨物语 (Hakimi Cozy Seasons)
+
+> Google Antigravity **官方原生动态壁纸**主题插件 —— 经典反重力猫娘（Gemini 娘）3 合 1 治愈系无缝循环动态主题包。
+> **纯动态无音效 · 零客户端魔改 · 不惧官方更新 · 安装后原生一键切换。**
+
+## ✨ 3 套原生无缝循环动态主题
+
+所有壁纸均为 **1280×720 无缝循环动态 WebP（Animated WebP，静音、每张严格 < 4 MiB）**，专为 Antigravity 布局定制（**右侧人物主体 + 左侧通透留白**），首页全屏呈现动态插画并柔和渐隐，对话页搭配精准透明度与专属 **WCAG AA** 护眼色板，氛围感与代码可读性兼得。
+
+| 编号 | 主题预设名称 | 外观模式 | 动态效果与氛围亮点 |
+| --- | --- | --- | --- |
+| 01 | **哈基米 · 挪威蓝调** | 深色 Dark | 漫天多层视差雪花轻飘、掌心暖琥珀星灯旋转并如篝火般一亮一亮呼吸明灭、极夜星辰闪烁 |
+| 02 | **哈基米 · 圣诞驯鹿夜** | 深色 Dark | 挪威极光蓝调夜空下，大猫娘眨眼招手驾发光驯鹿雪橇迈步滑行，后座两只幼年小猫娘开心歪头 |
+| 03 | **哈基米 · 春日放风筝** | 浅色 Light | 春日草坡四只幼年小猫娘欢快蹦跳追逐，高空彩带四角星风筝随风摇曳，大猫娘温柔眨眼微笑 |
+
+---
+
+## 🎬 动态壁纸实时预览（GitHub 直接可看动效）
+
+### 01. 哈基米 · 挪威蓝调（Dark）
+![哈基米 · 挪威蓝调](assets/norway-blue-hour.webp)
+
+### 02. 哈基米 · 圣诞驯鹿夜（Dark）
+![哈基米 · 圣诞驯鹿夜](assets/nordic-xmas-sleigh.webp)
+
+### 03. 哈基米 · 春日放风筝（Light）
+![哈基米 · 春日放风筝](assets/spring-kites.webp)
+
+---
+
+## 🚀 快速安装（30 秒零门槛）
+
+### 方法一：一键安装脚本（推荐）
+
+- **Windows**：点击右上角 `Code` → `Download ZIP`，**完整解压后再**双击运行 `install-windows.bat`。
+- **macOS / Linux**：解压后在终端运行：
+  ```bash
+  chmod +x install-macos-linux.sh && ./install-macos-linux.sh
+  ```
+
+### 方法二：手动复制安装
+
+将本仓库中的 `plugin.json`、`themes/`、`assets/`（以及可选的 `README.md`、`LICENSE`）复制到 Antigravity 全局插件目录即可：
+
+- **Windows**：`%USERPROFILE%\.gemini\config\plugins\hakimi-cozy-seasons`
+- **macOS / Linux**：`~/.gemini/config/plugins/hakimi-cozy-seasons`
+
+> 本插件不修改 Antigravity 任何官方程序文件，删除该目录即可完全干净卸载。首次安装后若桌面端未立即刷新出插件，重启一次 Antigravity 即可。
+
+---
+
+## 🎨 如何在软件内一键切换
+
+1. **最直接（一次看全 3 套）**：打开 Antigravity 的 **Plugins（插件）→ 哈基米 · 温馨物语 → Themes**，即可一次性看到全部 3 套主题卡片，点任意卡片上的 **Apply** 立即切换（切到 **New chat / Home** 首页或对话页即可预览动态壁纸）。
+2. **外观预设快速切换**：也可以在 **Settings（设置）→ Appearance（外观）→ Preset（预设）** 中切换——注意 Preset 列表会按当前的深色/浅色模式分组显示：
+   - **深色模式（Dark）**下显示：`哈基米 · 挪威蓝调`、`哈基米 · 圣诞驯鹿夜`
+   - **浅色模式（Light）**下显示：`哈基米 · 春日放风筝`
+3. 首页与聊天对话页均会播放无缝循环动态壁纸，侧边栏、设置页、气泡卡片与代码高亮同步切换为配套专属色板；随时可在 Preset 中切回 `Default` 默认主题。
+
+---
+
+## 📁 目录结构
+
+```text
+hakimi-cozy-seasons/
+├── plugin.json                     # Antigravity 原生插件清单（含展示名与图标）
+├── README.md                       # 展示与安装说明
+├── LICENSE                         # MIT 开源协议
+├── .gitattributes                  # 跨平台换行符与二进制文件保护配置
+├── .gitignore                      # Git 忽略规则
+├── themes/                         # 3 套专属配色、语法高亮与动态壁纸配置
+│   ├── 01-norway-blue-hour.json
+│   ├── 02-nordic-xmas-sleigh.json
+│   └── 03-spring-kites-light.json
+├── assets/                         # 3 套 1280×720 无限循环动态 WebP（均 < 4 MiB）+ 图标
+│   ├── logo.png
+│   ├── norway-blue-hour.webp
+│   ├── nordic-xmas-sleigh.webp
+│   └── spring-kites.webp
+├── install-windows.bat             # Windows 一键安装/升级脚本（防误删校验）
+└── install-macos-linux.sh          # macOS / Linux 一键安装/升级脚本（防误删校验）
+```
+
+## 📄 开源协议
+
+基于 [MIT License](LICENSE) 开源，欢迎 Star、Fork 或二创更多温馨季节番外主题！

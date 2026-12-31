@@ -1,0 +1,57 @@
+{
+  "id": "03-spring-kites-light",
+  "label": "哈基米 · 春日放风筝",
+  "mode": "light",
+  "seeds": {
+    "background": "#f3f9f2",
+    "foreground": "#1b2e22",
+    "primary": "#2e7d52",
+    "primaryForeground": "#f7fcf7",
+    "codeForeground": "#1f5f47",
+    "sidebar": "#e9f4e7e8",
+    "card": "#ffffffdb",
+    "homeGlow": "#69c98338",
+    "border": "#2a6b4626",
+    "cardBorder": "#2a6b4633",
+    "link": "#1f6c6a",
+    "success": "#1e7a46",
+    "warning": "#9c5c00",
+    "error": "#bf2f45",
+    "sidebarStrong": "#e9f4e7f5",
+    "cardStrong": "#fffffff2",
+    "borderStrong": "#2a6b4642",
+    "cardBorderStrong": "#2a6b4652"
+  },
+  "syntax": {
+    "comment": "#537560",
+    "punctuation": "#466352",
+    "property": "#1d6b66",
+    "deleted": "#bf2f45",
+    "inserted": "#1e7a46",
+    "tag": "#6b47a8",
+    "constant": "#8a5200",
+    "number": "#8a5200",
+    "string": "#236b3e",
+    "attrName": "#5f43a3",
+    "builtin": "#1d657d",
+    "operator": "#3b5947",
+    "variable": "#1b2e22",
+    "attrValue": "#236b3e",
+    "keyword": "#6e42ad",
+    "function": "#1b6375",
+    "className": "#855200",
+    "regex": "#a63865"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/spring-kites.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/spring-kites.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

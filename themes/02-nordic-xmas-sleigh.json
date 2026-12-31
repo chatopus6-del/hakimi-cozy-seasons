@@ -1,0 +1,57 @@
+{
+  "id": "02-nordic-xmas-sleigh",
+  "label": "哈基米 · 圣诞驯鹿夜",
+  "mode": "dark",
+  "seeds": {
+    "background": "#11162a",
+    "foreground": "#f4f2ff",
+    "primary": "#f59e6c",
+    "primaryForeground": "#1c0e06",
+    "codeForeground": "#ffd58a",
+    "sidebar": "#0d1224e6",
+    "card": "#19203bd9",
+    "homeGlow": "#f59e6c44",
+    "border": "#a9b7e82e",
+    "cardBorder": "#f5b88440",
+    "link": "#8fd4ff",
+    "success": "#7ce4b8",
+    "warning": "#ffd078",
+    "error": "#ff8596",
+    "sidebarStrong": "#0c1122f5",
+    "cardStrong": "#1a2240f0",
+    "borderStrong": "#b9c7f54d",
+    "cardBorderStrong": "#f5b88466"
+  },
+  "syntax": {
+    "comment": "#8797c2",
+    "punctuation": "#a8b4d8",
+    "property": "#96d6ff",
+    "deleted": "#ff8596",
+    "inserted": "#7ce4b8",
+    "tag": "#ff99a8",
+    "constant": "#ffd480",
+    "number": "#ffd480",
+    "string": "#9de8c8",
+    "attrName": "#c9b3ff",
+    "builtin": "#82ccff",
+    "operator": "#d1dbf7",
+    "variable": "#f0eeff",
+    "attrValue": "#9de8c8",
+    "keyword": "#d2a8ff",
+    "function": "#8acbff",
+    "className": "#ffd480",
+    "regex": "#ff99a8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/nordic-xmas-sleigh.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/nordic-xmas-sleigh.webp",
+      "rendering": "auto",
+      "opacity": 0.27
+    }
+  }
+}

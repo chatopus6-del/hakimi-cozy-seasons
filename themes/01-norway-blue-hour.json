@@ -1,0 +1,57 @@
+{
+  "id": "01-norway-blue-hour",
+  "label": "哈基米 · 挪威蓝调",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1526",
+    "foreground": "#edf2ff",
+    "primary": "#f0b45a",
+    "primaryForeground": "#1a1207",
+    "codeForeground": "#9fd3ff",
+    "sidebar": "#0b1020e6",
+    "card": "#172038d9",
+    "homeGlow": "#d48bff3d",
+    "border": "#a6b8eb2e",
+    "cardBorder": "#f0b45a3d",
+    "link": "#8fd0ff",
+    "success": "#7de3b5",
+    "warning": "#f7c97e",
+    "error": "#ff8599",
+    "sidebarStrong": "#0b1020f5",
+    "cardStrong": "#18223cf0",
+    "borderStrong": "#b0c2f54d",
+    "cardBorderStrong": "#f0b45a61"
+  },
+  "syntax": {
+    "comment": "#7f92bd",
+    "punctuation": "#9eb0d6",
+    "property": "#8fd4ff",
+    "deleted": "#ff8599",
+    "inserted": "#7de3b5",
+    "tag": "#f49ac1",
+    "constant": "#f7c97e",
+    "number": "#f7c97e",
+    "string": "#9be3c8",
+    "attrName": "#b8a8ff",
+    "builtin": "#7cc6ff",
+    "operator": "#c8d6f5",
+    "variable": "#e3ecff",
+    "attrValue": "#9be3c8",
+    "keyword": "#c6a4ff",
+    "function": "#80c8ff",
+    "className": "#ffd18c",
+    "regex": "#f49ac1"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/norway-blue-hour.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/norway-blue-hour.webp",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}
