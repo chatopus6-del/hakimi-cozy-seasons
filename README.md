@@ -19,6 +19,16 @@
 
 ---
 
+## 🖥️ 软件实装效果与 1080p 演示 PV
+
+🎬 **[点击下载 / 观看 36 秒 1080p 完整演示 PV（含原创配乐）](https://github.com/chatopus6-del/hakimi-cozy-seasons/releases/download/v1.0.0/hakimi-cozy-seasons-pv-v1.0.mp4)**
+
+| 挪威蓝调 · 聊天与代码高亮 | 圣诞驯鹿夜 · 首页开屏 | 春日放风筝 · 浅色护眼 |
+| :---: | :---: | :---: |
+| ![挪威蓝调实装](docs/showcase-01-norway.jpg) | ![圣诞驯鹿夜实装](docs/showcase-02-xmas.jpg) | ![春日放风筝实装](docs/showcase-03-spring.jpg) |
+
+---
+
 ## 🎬 动态壁纸实时预览（GitHub 直接可看动效）
 
 ### 01. 哈基米 · 挪威蓝调（Dark）
